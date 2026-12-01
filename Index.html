@@ -1,0 +1,128 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Index</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Belleza&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Gabarito:wght@400..900&family=Luxurious+Roman&family=Playball&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Protest+Strike&display=swap" rel="stylesheet">
+	<script src="https://code.jquery.com/jquery-3.7.1.min.js"
+			integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous">
+	</script>
+	<script src="https://code.jquery.com/ui/1.14.1/jquery-ui.min.js" integrity="sha256-AlTido85uXPlSyyaZNsjJXeCs07eSv3r43kyCVc8ChI="
+			crossorigin="anonymous"></script>
+	<style>
+		h1 {
+			font-family: "Martel Sans", sans-serif;
+  			font-weight: 200;
+			font-style: normal;
+			font-size: 2em;
+			padding: 20px;
+			text-align: center;
+		} 
+		body {
+			max-width: 80%;
+			width: 1000px;
+			margin: 50px auto;
+			align-content: center;
+		}
+		p {
+			font-family: "Martel Sans", sans-serif;
+  			font-weight: 300;
+			font-style: normal;
+			font-size: 1em;
+			width: 1024px;
+			max-width: 100%;
+			margin-top: 20px;
+		}
+		main {
+			width: 1024px;
+			height: auto;
+			display: flex;
+			justify-content: center;
+			gap: 10px;
+			margin: 24px;
+		}
+		#list {
+			width: 198px;
+			height: 250px;
+			background: white;
+			border-radius: 12px;
+			border: 1px solid black;
+			padding: 15px;
+		}
+		#list li {
+			width: 198px;
+			height: 48px;
+			background: black;
+			border-radius: 12px;
+			margin: 2px 0;
+			list-style: none;
+			text-align: center;
+			font-family: "Martel Sans", sans-serif;
+  			font-weight: 300;
+			font-style: normal;
+			font-size: 1em;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			color: white;
+		}
+		#polkadots {
+			width: 800px;
+			height: 600px;
+			border-radius: 12px;
+			float: right;
+			background: url("birdonbranch.jpg");
+			background-repeat: no-repeat;
+			background-size: cover;
+		}
+		#circle {
+			width: 300px;
+			height: 300px;
+			background: rgba(255,255,255,0.25);
+			border-radius: 50%;
+			backdrop-filter: blur(6px);
+			border: 2px solid dimgray;
+			box-shadow: 2px 3px 6px rgba(255,255,255,0.33);
+		}
+		button {
+			width: 150px;
+			height: 50px;
+			background: black;
+			border-radius: 10px;
+			margin: 24px auto;
+			color: white;
+			font-family: "Martel Sans", sans-serif;
+  			font-weight: 300;
+			font-style: normal;
+			font-size: 1.25em;
+		}
+	</style>
+	</head>
+<body>
+	<h1>Birds</h1>
+	<p>Birds are fascinating animals that can be found all over the world, from forests and deserts to oceans and even busy cities. There are thousands of different bird species, each with its own unique appearance, behaviors, and characteristics. Most birds have feathers, wings, beaks, and two legs, which help them survive in their environments. Birds communicate with one another through songs, calls, and movements, which they use to find mates, warn others about danger, and protect their territories. Some birds, like parrots and crows, are especially intelligent and can learn sounds, solve problems, and even recognize familiar people. Many birds build nests in trees, bushes, cliffs, or other sheltered areas where they lay their eggs and raise their young. Birds play an important role in the environment by spreading seeds, pollinating plants, controlling insect populations, and helping maintain healthy ecosystems. Whether they are tiny hummingbirds hovering near flowers or large eagles soaring high above mountains, birds are an important part of nature and contribute to the balance of the world around us.</p>
+	<main>
+	<div id="list">
+		<li>Item 5</li>
+		<li>Item 4</li>
+		<li>Item 3</li>
+		<li>Item 2</li>
+		<li>Item 1</li>
+	</div>
+	<div id="polkadots">
+		<div id="circle"></div>
+	</div>
+		</main>
+		<script>
+			$(function(){
+				$("#list").sortable();
+			});
+			$(function(){
+				$("#circle").draggable();
+			});
+		</script>
+	<button onClick="window.print()">Print</button>
+</body>
+</html>
